@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+html, body {
+  @apply bg-zinc-950 text-zinc-300;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+}

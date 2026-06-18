@@ -1,0 +1,8 @@
+{
+  "name": "ProjAssist",
+  "description": "A college project assistant for CS/DS students. Helps brainstorm ideas, guide coding, and generate documentation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
